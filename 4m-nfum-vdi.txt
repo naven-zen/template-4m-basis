@@ -1,0 +1,2 @@
+20260925 created and edited this file from NFUM VDI and will give a commit and push to origin, to check whether i can push from NFUM vdi
+20260928 signed up naven-gh-nfum user with nfum ad email, now doing some changes to commit and push code
