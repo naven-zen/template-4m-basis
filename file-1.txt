@@ -1,0 +1,31 @@
+test file-1
+20260808
+20260808-1
+branch-1 txt  -> commit - 2
+20260809 -> at this stage merged this branch with Master
+Now giving one more commit, master-to-branch-1 -> commit-3 
+Adding one more commit, master-to-branch-1 -> commit-4
+20260812 branch -> fast-forward-merge, update-1
+20260812 branch -> fast-forward-merge, update-2
+20260812 branch -> merge-wo-conflict-2, update-1
+20260812 branch -> merge-wo-conflict-2, update-2
+#### Here i have accepted both chnages, then source details add as first, then destination brnach detaisl added at end and added this line in merge commit
+20260812 branch -> merge-wo-conflict-1, update-1
+20260812 branch -> merge-wo-conflict-1, update-2
+20260812 branch -> master, to make this branch ahead of behind-commit branch, giving one commit
+20260818 branch -> stash-1, commit-1
+20260818 branch -> stash-2, update-1
+20260819 branch -> stash-1, "WIP in stash-1", applied stash-1 changes stash on top of master branch
+20260819 branch -> master, "WIP in master", from stash-1 branch, applied stash of master changes
+20260819 branch -> stash-2, "WIP in stash-2", commit-1
+20260830 branch -> detach-head-1, testing git restore --staged <file-name> command, file-1.txt commit-1
+20260830 branch -> reset-wit-n-out-hard, testing git reset command, so giving some 3 commits to get back to this commit-1
+
+20260830 branch -> revert-git, testing git revert command, so giving some 3 commits to get back to this commit-1
+20260830 branch -> revert-git, testing git revert command, so giving some 3 commits to get back to this commit-1, commit-2
+20260830 branch -> revert-git, testing git revert command, so giving some 3 commits to get back to this commit-1, commit-2, commit-3
+=======
+20260830 branch -> revert-git, testing git revert command, so giving some 3 commits to get back to this commit-1
+
+I have edited current and incoming commit messages as above and doing git revert --continue, b4 that i have given git revert <commit-ID>
+
